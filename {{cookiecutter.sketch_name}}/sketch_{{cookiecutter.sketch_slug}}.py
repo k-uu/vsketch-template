@@ -10,7 +10,7 @@ class {{cookiecutter.class_name}}(vsketch.SketchClass):
     def draw(self, vsk: vsketch.Vsketch) -> None:
         vsk.size(PAGE_SIZE, landscape=LANDSCAPE)
         vsk.scale("{{cookiecutter.preferred_unit}}")
-        vsk.penWidth("3mm")
+        vsk.penWidth("0.3mm")
 
         # Sketch goes here
 
